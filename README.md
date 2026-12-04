@@ -174,3 +174,5 @@ by the institutions of the European Union
 ## E-Rechnung
 
 - [eRechnungGuide.de](https://erechnung-guide.de) - Ratgeber, kostenloser XRechnung-Generator und Validator zur deutschen E-Rechnungspflicht (EN 16931 / XRechnung / ZUGFeRD).
+- [rechnungsprüfer.eu](https://xn--rechnungsprfer-qsb.eu/) - Kostenloser Open-Source-Validator für ZUGFeRD/Factur-X, XRechnung und EN 16931 mit den offiziellen Regeln von FeRD und KoSIT; prüft im Browser ohne Upload, auch als CLI und Docker-Service.
+  - [GitHub](https://github.com/ExtremTechniker/einvoice-validator)
