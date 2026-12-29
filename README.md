@@ -174,3 +174,4 @@ by the institutions of the European Union
 ## E-Rechnung
 
 - [eRechnungGuide.de](https://erechnung-guide.de) - Ratgeber, kostenloser XRechnung-Generator und Validator zur deutschen E-Rechnungspflicht (EN 16931 / XRechnung / ZUGFeRD).
+- [XML Invoice Converter](https://xmlinvoiceconverter.com/de/xrechnung-validator/) - Online-Validator und Konverter für XRechnung, ZUGFeRD, Factur-X und Peppol BIS (EN 16931), mit kostenloser Validierung.
